@@ -1,0 +1,15 @@
+# Office temporary / lock files
+~$*
+*.tmp
+
+# Power BI temporary files
+*.pbix.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
