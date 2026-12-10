@@ -83,4 +83,4 @@ Excel (Power Query, pivot tables) · SQL Server (T-SQL, window functions) · Pow
 
 ---
 
-**Duru Katre Sarnıç** · Data Analyst · [LinkedIn](https://www.linkedin.com/in/your-profile)
+**Duru Katre Sarnıç** · Data Analyst · [LinkedIn](https://www.linkedin.com/in/duru-katre-sarnic)
